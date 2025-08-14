@@ -1,0 +1,369 @@
+#include <linux/module.h>
+#define INCLUDE_VERMAGIC
+#include <linux/build-salt.h>
+#include <linux/elfnote-lto.h>
+#include <linux/export-internal.h>
+#include <linux/vermagic.h>
+#include <linux/compiler.h>
+
+#ifdef CONFIG_UNWINDER_ORC
+#include <asm/orc_header.h>
+ORC_HEADER;
+#endif
+
+BUILD_SALT;
+BUILD_LTO_INFO;
+
+MODULE_INFO(vermagic, VERMAGIC_STRING);
+MODULE_INFO(name, KBUILD_MODNAME);
+
+__visible struct module __this_module
+__section(".gnu.linkonce.this_module") = {
+	.name = KBUILD_MODNAME,
+	.init = init_module,
+#ifdef CONFIG_MODULE_UNLOAD
+	.exit = cleanup_module,
+#endif
+	.arch = MODULE_ARCH_INIT,
+};
+
+#ifdef CONFIG_RETPOLINE
+MODULE_INFO(retpoline, "Y");
+#endif
+
+
+
+static const char ____versions[]
+__used __section("__versions") =
+	"\x1c\x00\x00\x00\xd7\x22\x7f\x58"
+	"devmap_managed_key\0\0"
+	"\x18\x00\x00\x00\x65\x43\x62\x0f"
+	"pci_save_state\0\0"
+	"\x14\x00\x00\x00\x3b\x4a\x51\xc1"
+	"free_irq\0\0\0\0"
+	"\x18\x00\x00\x00\x59\xb5\x0a\xc8"
+	"swake_up_one\0\0\0\0"
+	"\x1c\x00\x00\x00\x1b\xc4\xb7\x4b"
+	"get_user_pages_fast\0"
+	"\x14\x00\x00\x00\xf3\xf5\x8a\xa7"
+	"ioread32\0\0\0\0"
+	"\x1c\x00\x00\x00\x2b\x2f\xec\xe3"
+	"alloc_chrdev_region\0"
+	"\x1c\x00\x00\x00\x48\x9f\xdb\x88"
+	"__check_object_size\0"
+	"\x18\x00\x00\x00\xfe\x9b\x8e\x2b"
+	"param_ops_uint\0\0"
+	"\x18\x00\x00\x00\xc2\x9c\xc4\x13"
+	"_copy_from_user\0"
+	"\x1c\x00\x00\x00\x68\xea\x53\x3d"
+	"pci_enable_device\0\0\0"
+	"\x14\x00\x00\x00\x53\x3f\x45\x4a"
+	"iowrite32\0\0\0"
+	"\x1c\x00\x00\x00\x8f\x18\x02\x7f"
+	"__msecs_to_jiffies\0\0"
+	"\x20\x00\x00\x00\x80\xca\xab\xd6"
+	"pci_enable_device_mem\0\0\0"
+	"\x14\x00\x00\x00\xa9\xa4\xe0\x83"
+	"pci_iomap\0\0\0"
+	"\x20\x00\x00\x00\x54\xd3\x44\x4d"
+	"pci_alloc_irq_vectors\0\0\0"
+	"\x14\x00\x00\x00\x6e\x4a\x6e\x65"
+	"snprintf\0\0\0\0"
+	"\x18\x00\x00\x00\x36\xf2\xb6\xc5"
+	"queue_work_on\0\0\0"
+	"\x18\x00\x00\x00\x86\x50\xc8\xc8"
+	"sg_free_table\0\0\0"
+	"\x20\x00\x00\x00\x2c\x8a\xd8\x48"
+	"__SCT__preempt_schedule\0"
+	"\x20\x00\x00\x00\xb5\x41\x87\x60"
+	"__init_swait_queue_head\0"
+	"\x14\x00\x00\x00\xbf\x0f\x54\x92"
+	"finish_wait\0"
+	"\x18\x00\x00\x00\xff\x34\xfc\x01"
+	"class_destroy\0\0\0"
+	"\x20\x00\x00\x00\xdd\x91\xb0\x08"
+	"__pci_register_driver\0\0\0"
+	"\x18\x00\x00\x00\x91\xf9\x72\x5d"
+	"pci_disable_msi\0"
+	"\x1c\x00\x00\x00\xf1\xaa\xf1\x6d"
+	"kernel_sigaction\0\0\0\0"
+	"\x1c\x00\x00\x00\x24\x6e\xf2\x07"
+	"pci_request_regions\0"
+	"\x18\x00\x00\x00\x3d\xc8\x68\xad"
+	"remap_pfn_range\0"
+	"\x10\x00\x00\x00\xba\x0c\x7a\x03"
+	"kfree\0\0\0"
+	"\x14\x00\x00\x00\x90\x24\xba\x71"
+	"pcpu_hot\0\0\0\0"
+	"\x28\x00\x00\x00\xcd\x94\x73\xea"
+	"__put_devmap_managed_page_refs\0\0"
+	"\x20\x00\x00\x00\x95\xd4\x26\x8c"
+	"prepare_to_wait_event\0\0\0"
+	"\x1c\x00\x00\x00\x6e\x64\xf7\xb3"
+	"kthread_should_stop\0"
+	"\x14\x00\x00\x00\x44\x43\x96\xe2"
+	"__wake_up\0\0\0"
+	"\x18\x00\x00\x00\x67\x53\xba\xbb"
+	"pci_irq_vector\0\0"
+	"\x1c\x00\x00\x00\xa9\xea\x83\x0e"
+	"kmem_cache_create\0\0\0"
+	"\x24\x00\x00\x00\x3f\x09\x42\xff"
+	"nvidia_p2p_dma_unmap_pages\0\0"
+	"\x20\x00\x00\x00\x0b\x05\xdb\x34"
+	"_raw_spin_lock_irqsave\0\0"
+	"\x1c\x00\x00\x00\x53\x54\x9a\xb1"
+	"__per_cpu_offset\0\0\0\0"
+	"\x18\x00\x00\x00\x64\xbd\x8f\xba"
+	"_raw_spin_lock\0\0"
+	"\x20\x00\x00\x00\xa2\xe8\x3d\xfd"
+	"pci_unregister_driver\0\0\0"
+	"\x18\x00\x00\x00\x8c\x89\xd4\xcb"
+	"fortify_panic\0\0\0"
+	"\x14\x00\x00\x00\xbb\x6d\xfb\xbd"
+	"__fentry__\0\0"
+	"\x18\x00\x00\x00\x20\x3a\x9a\x04"
+	"wake_up_process\0"
+	"\x24\x00\x00\x00\x97\x70\x48\x65"
+	"__x86_indirect_thunk_rax\0\0\0\0"
+	"\x10\x00\x00\x00\x7e\x3a\x2c\x12"
+	"_printk\0"
+	"\x20\x00\x00\x00\x97\x8c\x28\x28"
+	"prepare_to_swait_event\0\0"
+	"\x18\x00\x00\x00\x81\xc8\x24\x1d"
+	"___ratelimit\0\0\0\0"
+	"\x1c\x00\x00\x00\xad\x8a\xdd\x8d"
+	"schedule_timeout\0\0\0\0"
+	"\x14\x00\x00\x00\x51\x0e\x00\x01"
+	"schedule\0\0\0\0"
+	"\x18\x00\x00\x00\xf2\x86\xb9\x9c"
+	"vmalloc_base\0\0\0\0"
+	"\x1c\x00\x00\x00\xcb\xf6\xfd\xf0"
+	"__stack_chk_fail\0\0\0\0"
+	"\x18\x00\x00\x00\xeb\x5c\xfd\xb2"
+	"__put_user_4\0\0\0\0"
+	"\x14\x00\x00\x00\xfc\x11\x89\x61"
+	"numa_node\0\0\0"
+	"\x1c\x00\x00\x00\xb7\xc6\x20\x6e"
+	"kmem_cache_alloc\0\0\0\0"
+	"\x28\x00\x00\x00\xb3\x1c\xa2\x87"
+	"__ubsan_handle_out_of_bounds\0\0\0\0"
+	"\x18\x00\x00\x00\xa8\x85\xf9\xb3"
+	"sg_alloc_table\0\0"
+	"\x14\x00\x00\x00\x46\xf5\xab\x0a"
+	"cdev_add\0\0\0\0"
+	"\x28\x00\x00\x00\xe4\x6f\xb3\xbc"
+	"hugetlb_optimize_vmemmap_key\0\0\0\0"
+	"\x1c\x00\x00\x00\xec\x82\x83\x2f"
+	"pci_find_capability\0"
+	"\x28\x00\x00\x00\xcd\x92\xbb\x50"
+	"nvidia_p2p_put_pages_persistent\0"
+	"\x18\x00\x00\x00\x75\x79\x48\xfe"
+	"init_wait_entry\0"
+	"\x14\x00\x00\x00\x1d\x8a\x37\x98"
+	"cc_mkdec\0\0\0\0"
+	"\x18\x00\x00\x00\x5a\xca\x8c\x6a"
+	"pci_enable_msi\0\0"
+	"\x14\x00\x00\x00\xd2\x19\xbc\x57"
+	"down_write\0\0"
+	"\x14\x00\x00\x00\x25\x7a\x80\xce"
+	"up_write\0\0\0\0"
+	"\x18\x00\x00\x00\x7f\x79\x91\x60"
+	"synchronize_rcu\0"
+	"\x20\x00\x00\x00\x8e\x83\xd5\x92"
+	"request_threaded_irq\0\0\0\0"
+	"\x18\x00\x00\x00\x3a\x46\xee\xf4"
+	"device_create\0\0\0"
+	"\x18\x00\x00\x00\xa1\xa6\x4f\xc7"
+	"class_create\0\0\0\0"
+	"\x1c\x00\x00\x00\x63\xa5\x03\x4c"
+	"random_kmalloc_seed\0"
+	"\x18\x00\x00\x00\xfc\xdd\xce\x08"
+	"finish_swait\0\0\0\0"
+	"\x14\x00\x00\x00\x4b\x8d\xfa\x4d"
+	"mutex_lock\0\0"
+	"\x18\x00\x00\x00\xfc\xb4\x01\x73"
+	"kmem_cache_free\0"
+	"\x18\x00\x00\x00\x27\x1b\x68\x42"
+	"dma_alloc_attrs\0"
+	"\x20\x00\x00\x00\xf8\x24\xc3\x5c"
+	"pci_read_config_word\0\0\0\0"
+	"\x28\x00\x00\x00\xeb\x58\xbf\x2a"
+	"pci_aer_clear_nonfatal_status\0\0\0"
+	"\x18\x00\x00\x00\xd9\xe8\xa1\x53"
+	"_find_next_bit\0\0"
+	"\x1c\x00\x00\x00\x71\x22\x5a\x5a"
+	"__cpu_online_mask\0\0\0"
+	"\x18\x00\x00\x00\xc6\x4f\x62\x2a"
+	"kthread_stop\0\0\0\0"
+	"\x1c\x00\x00\x00\xeb\x16\xf2\xfe"
+	"_raw_spin_trylock\0\0\0"
+	"\x18\x00\x00\x00\x9f\x0c\xfb\xce"
+	"__mutex_init\0\0\0\0"
+	"\x24\x00\x00\x00\x70\xce\x5c\xd3"
+	"_raw_spin_unlock_irqrestore\0"
+	"\x14\x00\x00\x00\x3e\x0c\x2d\xe9"
+	"pci_iounmap\0"
+	"\x1c\x00\x00\x00\x7c\x0f\x59\x11"
+	"pci_restore_state\0\0\0"
+	"\x10\x00\x00\x00\xc5\x8f\x57\xfb"
+	"memset\0\0"
+	"\x18\x00\x00\x00\x12\x77\x91\x28"
+	"pci_set_master\0\0"
+	"\x1c\x00\x00\x00\xca\x39\x82\x5b"
+	"__x86_return_thunk\0\0"
+	"\x14\x00\x00\x00\xd5\xe3\x7d\x01"
+	"nr_cpu_ids\0\0"
+	"\x18\x00\x00\x00\xe1\xbe\x10\x6b"
+	"_copy_to_user\0\0\0"
+	"\x20\x00\x00\x00\x54\xea\xa5\xd9"
+	"__init_waitqueue_head\0\0\0"
+	"\x18\x00\x00\x00\x2a\xbe\xc4\x96"
+	"kthread_bind\0\0\0\0"
+	"\x34\x00\x00\x00\x07\x1d\x38\x30"
+	"pcie_capability_clear_and_set_word_unlocked\0"
+	"\x10\x00\x00\x00\xa6\x50\xba\x15"
+	"jiffies\0"
+	"\x20\x00\x00\x00\xba\x90\x58\x47"
+	"kthread_create_on_node\0\0"
+	"\x20\x00\x00\x00\x80\x1f\xed\x0d"
+	"dma_set_coherent_mask\0\0\0"
+	"\x10\x00\x00\x00\xfd\xf9\x3f\x3c"
+	"sprintf\0"
+	"\x2c\x00\x00\x00\x61\xe5\x48\xa6"
+	"__ubsan_handle_shift_out_of_bounds\0\0"
+	"\x18\x00\x00\x00\x39\xbe\x3e\xeb"
+	"dma_free_attrs\0\0"
+	"\x10\x00\x00\x00\x97\x82\x9e\x99"
+	"vfree\0\0\0"
+	"\x24\x00\x00\x00\x33\xb3\x91\x60"
+	"unregister_chrdev_region\0\0\0\0"
+	"\x18\x00\x00\x00\x38\xf0\x13\x32"
+	"mutex_unlock\0\0\0\0"
+	"\x1c\x00\x00\x00\x3c\xef\x3d\x6e"
+	"pci_release_regions\0"
+	"\x10\x00\x00\x00\xe4\x15\xe2\xfb"
+	"sg_next\0"
+	"\x24\x00\x00\x00\xe4\x7d\xbc\x5c"
+	"nvidia_p2p_dma_map_pages\0\0\0\0"
+	"\x14\x00\x00\x00\xc4\x83\x41\x34"
+	"__folio_put\0"
+	"\x18\x00\x00\x00\xdf\xd3\x29\x67"
+	"__get_user_4\0\0\0\0"
+	"\x1c\x00\x00\x00\xfd\xf6\x62\xc2"
+	"kobject_set_name\0\0\0\0"
+	"\x18\x00\x00\x00\x5f\xc1\x06\x3c"
+	"device_destroy\0\0"
+	"\x1c\x00\x00\x00\x65\x62\xf5\x2c"
+	"__dynamic_pr_debug\0\0"
+	"\x1c\x00\x00\x00\x39\x82\xfb\x4c"
+	"set_page_dirty_lock\0"
+	"\x1c\x00\x00\x00\x6f\x09\x95\x88"
+	"pci_disable_msix\0\0\0\0"
+	"\x1c\x00\x00\x00\xf4\xff\xc1\xda"
+	"pci_disable_device\0\0"
+	"\x18\x00\x00\x00\x4a\xab\x6c\xe1"
+	"boot_cpu_data\0\0\0"
+	"\x18\x00\x00\x00\x2f\x5c\x7e\xae"
+	"pcie_set_readrq\0"
+	"\x18\x00\x00\x00\x97\xf5\xea\x68"
+	"dma_set_mask\0\0\0\0"
+	"\x1c\x00\x00\x00\x9a\x20\x08\x05"
+	"dma_unmap_sg_attrs\0\0"
+	"\x18\x00\x00\x00\x04\x4f\xe1\x22"
+	"kmalloc_trace\0\0\0"
+	"\x24\x00\x00\x00\xe6\x26\x1e\xf9"
+	"nvidia_p2p_free_page_table\0\0"
+	"\x1c\x00\x00\x00\xeb\x10\xcf\x46"
+	"cachemode2protval\0\0\0"
+	"\x20\x00\x00\x00\x59\xb6\xce\x2f"
+	"pci_read_config_byte\0\0\0\0"
+	"\x2c\x00\x00\x00\xc6\xfa\xb1\x54"
+	"__ubsan_handle_load_invalid_value\0\0\0"
+	"\x10\x00\x00\x00\x8f\x68\xee\xd6"
+	"vmalloc\0"
+	"\x20\x00\x00\x00\xb6\xb7\x58\x92"
+	"pci_write_config_word\0\0\0"
+	"\x1c\x00\x00\x00\x34\x4b\xb5\xb5"
+	"_raw_spin_unlock\0\0\0\0"
+	"\x14\x00\x00\x00\x6b\x47\x85\x31"
+	"cdev_init\0\0\0"
+	"\x14\x00\x00\x00\x45\x3a\x23\xeb"
+	"__kmalloc\0\0\0"
+	"\x20\x00\x00\x00\x5d\x7b\xc1\xe2"
+	"__SCT__might_resched\0\0\0\0"
+	"\x18\x00\x00\x00\x44\x99\xa9\x37"
+	"kmalloc_caches\0\0"
+	"\x28\x00\x00\x00\xb0\x5b\xc7\xfe"
+	"nvidia_p2p_get_pages_persistent\0"
+	"\x14\x00\x00\x00\x1a\x27\x1c\xf4"
+	"cdev_del\0\0\0\0"
+	"\x1c\x00\x00\x00\x0c\x6c\x46\xbb"
+	"kmem_cache_destroy\0\0"
+	"\x1c\x00\x00\x00\xd7\xbc\xd2\x06"
+	"dma_map_sg_attrs\0\0\0\0"
+	"\x14\x00\x00\x00\xd3\x85\x33\x2d"
+	"system_wq\0\0\0"
+	"\x18\x00\x00\x00\x65\x83\x85\xfa"
+	"module_layout\0\0\0"
+	"\x00\x00\x00\x00\x00\x00\x00\x00";
+
+MODULE_INFO(depends, "nvidia");
+
+MODULE_ALIAS("pci:v000010EEd00009048sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00009044sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00009042sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00009041sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd0000903Fsv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00009038sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00009028sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00009018sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00009034sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00009024sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00009014sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00009032sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00009022sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00009012sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00009031sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00009021sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00009011sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00008011sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00008012sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00008014sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00008018sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00008021sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00008022sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00008024sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00008028sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00008031sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00008032sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00008034sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00008038sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00007011sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00007012sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00007014sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00007018sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00007021sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00007022sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00007024sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00007028sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00007031sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00007032sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00007034sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00007038sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00006828sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00006830sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00006928sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00006930sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00006A28sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00006A30sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00006D30sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00004808sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00004828sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00004908sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00004A28sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00004B28sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v000010EEd00002808sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v00001D0Fd0000F000sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v00001D0Fd0000F001sv*sd*bc*sc*i*");
+
+MODULE_INFO(srcversion, "D701CF561BA34F86974FCFD");
